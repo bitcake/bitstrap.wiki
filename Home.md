@@ -2,7 +2,7 @@ Welcome to the BitStrap wiki!
 
 Here is the manual of the cool features you'll find in this repository :)
 
-## Cool Features
+## Awesome Tools
 
 - UMake
 - WebApi
