@@ -13,10 +13,10 @@
 - Tween
   - TweenShader
 - Util
-  - [BitStream](Util BitStream)
-  - [CircularBuffer](Util CircularBuffer)
-  - [Create](Util Create)
-  - [PlayerPrefProperty]Util PlayerPrefProperty)
-  - [SafeAction](Util SafeAction)
-  - [Singleton](Util Singleton)
-  - [Timer](Util Timer)
+  - [BitStream](BitStream)
+  - [CircularBuffer](CircularBuffer)
+  - [Create](Create)
+  - [PlayerPrefProperty](PlayerPrefProperty)
+  - [SafeAction](SafeAction)
+  - [Singleton](Singleton)
+  - [Timer](Timer)
