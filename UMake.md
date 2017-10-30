@@ -6,7 +6,7 @@ targets (Windows, WebGL, etc) and build them at anytime with the push of a butto
 ## Features
 
 - UMake scriptable object
-- Build targets (receipts)
+- UMake targets (receipts)
 - Pre and Post build actions
 - Command line interface
 
@@ -14,7 +14,7 @@ targets (Windows, WebGL, etc) and build them at anytime with the push of a butto
 
 The UMake (`UMake.cs`) scriptable object is the centralized place where you can see all your build targets.
 You'll find it at `Assets/BitStrap/Plugins/UMake/Editor/UMake.asset`. Alternatively, select it by pressing
-`ctrl+alt+b` (`command+alt+b` on Mac). There you'll find a collection of all your build targets.
+`ctrl+alt+b` (`command+alt+b` on Mac). There you'll find a collection of all your UMake targets.
 
 ![UMake](images/UMake/umake.png)
 
@@ -24,6 +24,44 @@ Also, there you can choose your `Build Path`, a folder where all builds made are
 configure one to prevent UMake from asking for a build folder every time you hit _build_. Also, if you plan to
 use it form the command line, the build path is required.
 
-### Build targets (receipts)
+`Version` is the current build version string. You can use whatever format you want here. The idea is to
+uniquely identify different builds.
 
-Build targets (`UMakeBuildTarget.cs`)
+### UMake targets (receipts)
+
+Build targets (`UMakeBuildTarget.cs`) are like receipts of how to make a specific build. That could be
+_Windows 32bits Itch_, _Windows 64bits Steam_, _Mac Development_, _Mac Production_, _WebGL_, and so
+on. It's up to you how to organize your build targets.
+
+![UMakeTarget](images/UMake/umake-target.png)
+
+There are a few things here to note.
+
+#### Build Settings
+
+`Build Target` is the Unity build target. Choose if you want to target Windows, Mac or even Android.
+
+`Build Options` are some Unity options you can choose for your build. Learn more about them
+[here](https://docs.unity3d.com/ScriptReference/BuildOptions.html).
+
+`File Name Override`, if not empty, will change the final executable name. There are two variables you can use:
+- `{TARGET}` will expand to this UMake target name
+- `{VERSION}` will expand to the build version you set in the UMake asset
+
+#### Button row
+
+`Open Folder` will open this target's build folder (the one inside the build path you setup in UMake scriptable
+object).
+
+`Pre Actions` will execute this target's pre build actions.
+
+`Build` will first execute this target's pre build actions and then build it.
+
+`Post Actions` will execute this target's post build actions.
+
+#### Pre Build Actions
+
+
+
+#### Post Build Actions
+
