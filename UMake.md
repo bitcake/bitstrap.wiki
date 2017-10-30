@@ -10,7 +10,7 @@ targets (Windows, WebGL, etc) and build them at anytime with the push of a butto
 - Pre and Post build actions
 - Command line interface
 
-### UMake scriptable object
+## UMake scriptable object
 
 The UMake (`UMake.cs`) scriptable object is the centralized place where you can see all your build targets.
 You'll find it at `Assets/BitStrap/Plugins/UMake/Editor/UMake.asset`. Alternatively, select it by pressing
@@ -27,7 +27,7 @@ use it form the command line, the build path is required.
 `Version` is the current build version string. You can use whatever format you want here. The idea is to
 uniquely identify different builds.
 
-### UMake targets (receipts)
+## UMake targets (receipts)
 
 Build targets (`UMakeBuildTarget.cs`) are like receipts of how to make a specific build. That could be
 _Windows 32bits Itch_, _Windows 64bits Steam_, _Mac Development_, _Mac Production_, _WebGL_, and so
@@ -37,7 +37,7 @@ on. It's up to you how to organize your build targets.
 
 There are a few things here to note.
 
-#### Build Settings
+### Build Settings
 
 `Build Target` is the Unity build target. Choose if you want to target Windows, Mac or even Android.
 
@@ -48,7 +48,7 @@ There are a few things here to note.
 - `{TARGET}` will expand to this UMake target name
 - `{VERSION}` will expand to the build version you set in the UMake asset
 
-#### Button row
+### Button row
 
 `Open Folder` will open this target's build folder (the one inside the build path you setup in UMake scriptable
 object).
@@ -59,9 +59,24 @@ object).
 
 `Post Actions` will execute this target's post build actions.
 
-#### Pre Build Actions
+### Pre/Post Build Actions
 
+Here is the _extensible_ part of UMake. These are actions that are performed before or after the build given in
+which list they are. Build actions can be anything you want. A couple of examples are
+`IncrementVersionBuildAction` that will increment the version present in UMake and `SteamUploadBuildAction` that
+will upload the executable to Steam.
 
+You can put here any custom script you want. Say that, in this target, you need to change the url of your
+backend to production. You'd create a new build action that would have a reference to your backend prefab and
+then, _on execute_, change the url in the prefab.
 
-#### Post Build Actions
+## Creating Build Actions
 
+A build action is a simple `ScriptableObject`. Create a script that inherits from `UMakeBuildAction` and
+override the method
+
+```csharp
+public virtual void Execute( UMake umake, UMakeTarget target )
+```
+
+There you can put whatever code that should execute as a pre or post build action.
