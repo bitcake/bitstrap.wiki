@@ -73,10 +73,13 @@ then, _on execute_, change the url in the prefab.
 ## Creating Build Actions
 
 A build action is a simple `ScriptableObject`. Create a script that inherits from `UMakeBuildAction` and
-override the method
+override the method `Execute()`.
 
 ```csharp
 public virtual void Execute( UMake umake, UMakeTarget target )
 ```
 
-There you can put whatever code that should execute as a pre or post build action.
+There you can put whatever code that should execute as a pre or post build action. Once you have your build
+action script, create an instance of it by right-clicking the script and selecting
+`Create > Scriptable Object Instance`. Now you can add this asset to your build target pre/post build actions
+and it will execute accordingly.
