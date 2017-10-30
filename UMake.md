@@ -1,12 +1,12 @@
 # UMake
 
-UMake is an extensible build system for Unity. It allows you to configure receipts for several
-targets (Windows, WebGL, etc) and build them at anytime with the push of a button.
+UMake is an extensible build system for Unity. It allows you to configure recipes for several
+targets (Windows, WebGL, etc) and build them at any time with the push of a button.
 
 ## Features
 
 - UMake scriptable object
-- UMake targets (receipts)
+- UMake targets (recipes)
 - Pre and Post build actions
 - Command line interface
 
@@ -27,9 +27,9 @@ use it form the command line, the build path is required.
 `Version` is the current build version string. You can use whatever format you want here. The idea is to
 uniquely identify different builds.
 
-## UMake targets (receipts)
+## UMake targets (recipes)
 
-Build targets (`UMakeBuildTarget.cs`) are like receipts of how to make a specific build. That could be
+Build targets (`UMakeBuildTarget.cs`) are like recipes of how to make a specific build. That could be
 _Windows 32bits Itch_, _Windows 64bits Steam_, _Mac Development_, _Mac Production_, _WebGL_, and so
 on. It's up to you how to organize your build targets.
 
