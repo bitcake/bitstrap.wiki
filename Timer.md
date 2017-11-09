@@ -40,7 +40,8 @@ public sealed class MyScript : MonoBehaviour
 If you need extra precision control, you can use `Timer.onTimerPrecise` which is very similar to `Timer.onTimer` but it will also give you a `float latency` parameter. It represents how much _latency_ your callback was called with.
 
 Also, you can make a looping timer (one that as soon it ends, it starts again) by using this pattern:
-```
+
+```csharp
 private void Awake()
 {
     // As soon as it calls, the timer will be restarted
