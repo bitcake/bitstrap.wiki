@@ -72,9 +72,11 @@ then, _on execute_, change the url in the prefab.
 
 ### Command line interface
 
-It's possible to invoke UMake features from the command line. Unity has support for calling a static method from the command line with the `-executeMethod <ClassName.MethodName>` param ([unity documentation](https://docs.unity3d.com/Manual/CommandLineArguments.html)). In our case, it'd be `-executeMethod BitStrap.UMakeCli.<CliMethod>`. For any of these methods, you can pass parameters to them by appending `paramName:paramValue` args to the Unity Cli call.
+It's possible to invoke UMake features from the command line. Unity has support for calling a static method from the command line with the `-executeMethod <ClassName.MethodName>` param ([unity documentation](https://docs.unity3d.com/Manual/CommandLineArguments.html)). In our case, it'd be `-executeMethod BitStrap.UMakeCli.<CliMethod>`. For any of these methods, you can pass parameters to them by appending a series of `paramName:paramValue` args to the Unity Cli call.
 
 **NOTE: neither `paramName` nor `paramValue` can have _white spaces_ in them!!**
+
+Also, if you have custom build actions that you'd like to get custom params from the Cli, just append the params as normal and you can access them with `Args.Get( paramName )`.
 
 Possible Cli methods:
 - `BitStrap.UMakeCli.Build`
