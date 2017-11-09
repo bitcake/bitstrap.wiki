@@ -70,6 +70,21 @@ You can put here any custom script you want. Say that, in this target, you need 
 backend to production. You'd create a new build action that would have a reference to your backend prefab and
 then, _on execute_, change the url in the prefab.
 
+### Command line interface
+
+It's possible to invoke UMake features from the command line. Unity has support for calling a static method from the command line with the `-executeMethod <ClassName.MethodName>` param ([unity documentation](https://docs.unity3d.com/Manual/CommandLineArguments.html)). In our case, it'd be `-executeMethod BitStrap.UMakeCli.<CliMethod>`. For any of these methods, you can pass parameters to them by appending `paramName:paramValue` args to the Unity Cli call.
+
+**NOTE: neither `paramName` nor `paramValue` can have _white spaces_ in them!!**
+
+Possible Cli methods:
+- `BitStrap.UMakeCli.Build`
+  - `target`: which UMake target (recipe) will be built (remember that building a target also executes its pre build actions)
+  - `buildPath`: where the build will be located
+- `BitStrap.UMakeCli.PreActions`
+  - `target`: from which UMake target (recipe) it will execute _pre build actions_
+- `BitStrap.UMakeCli.PostActions`
+  - `target`: from which UMake target (recipe) it will execute _post build actions_
+
 ## Creating Build Actions
 
 A build action is a simple `ScriptableObject`. Create a script that inherits from `UMakeBuildAction` and
