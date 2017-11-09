@@ -35,3 +35,20 @@ public sealed class MyScript : MonoBehaviour
     }
 }
 ```
+
+If you need extra precision control, you can use
+```csharp
+SafeAction<float> onTimerPrecise
+```
+which will give you as a parameter how much time has passed since when it should've been called. With this param, you know how much _latency_ your callback was called.
+
+Also, you can make a looping timer (one that as soon it ends, it starts again) by using this pattern:
+```
+private void Awake()
+{
+    // As soon as it calls, the timer will be restarted
+    myTimer.onTimerPrecise.Register( myTimer.Start );
+
+    myTimer.onTimer.Register( /* others callbacks */ );
+}
+```
