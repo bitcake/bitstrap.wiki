@@ -2,7 +2,7 @@
 
 A simple timer for your MonoBehaviours. Given a timer length and a callback, the callback will be called after that many seconds have elapsed once the timer is started. It is possible to edit its length in the inspector.
 
-Also, it's a type-safe alternative to `Invoke( methodName, delay )`.
+It's a type-safe alternative to `Invoke( methodName, delay )`.
 
 ### Note
 
@@ -17,6 +17,7 @@ using BitStrap;
 public sealed class MyScript : MonoBehaviour
 {
     // Create a timer with a default length of 2 seconds.
+    // It's length can be changed in the inspector :)
     public Timer myTimer = new Timer( 2.0f );
 
     private void OnTimer()
