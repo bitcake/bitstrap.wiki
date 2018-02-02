@@ -1,4 +1,5 @@
 - [Home](Home)
+- [Common Use Cases](Common-Use-Cases)
 
 ---
 
