@@ -17,7 +17,7 @@ Here is the manual of all the cool features you'll find in this repository :)
 - [RuntimeConsole](RuntimeConsole)
 - Editor Tools
   - [BehaviourButton](BehaviourButton)
-  - Isolate
+  - [Isolate](Isolate)
   - Custom Editors and Property Drawers
 - Tween
   - TweenShader
