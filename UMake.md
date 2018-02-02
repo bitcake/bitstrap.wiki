@@ -1,12 +1,12 @@
 # UMake
 
-UMake is an extensible build system for Unity. It allows you to configure receipts for several
-targets (Windows, WebGL, etc) and build them at anytime with the push of a button.
+UMake is an extensible build system for Unity. It allows you to configure recipes for several
+targets (Windows, WebGL, etc) and build them at any time with the push of a button.
 
 ## Features
 
 - UMake scriptable object
-- UMake targets (receipts)
+- UMake targets (recipes)
 - Pre and Post build actions
 - Command line interface
 
@@ -27,9 +27,9 @@ use it form the command line, the build path is required.
 `Version` is the current build version string. You can use whatever format you want here. The idea is to
 uniquely identify different builds.
 
-## UMake targets (receipts)
+## UMake targets (recipes)
 
-Build targets (`UMakeBuildTarget.cs`) are like receipts of how to make a specific build. That could be
+Build targets (`UMakeBuildTarget.cs`) are like recipes of how to make a specific build. That could be
 _Windows 32bits Itch_, _Windows 64bits Steam_, _Mac Development_, _Mac Production_, _WebGL_, and so
 on. It's up to you how to organize your build targets.
 
@@ -69,6 +69,23 @@ will upload the executable to Steam.
 You can put here any custom script you want. Say that, in this target, you need to change the url of your
 backend to production. You'd create a new build action that would have a reference to your backend prefab and
 then, _on execute_, change the url in the prefab.
+
+### Command line interface
+
+It's possible to invoke UMake features from the command line. Unity has support for calling a static method from the command line with the `-executeMethod <ClassName.MethodName>` param ([unity documentation](https://docs.unity3d.com/Manual/CommandLineArguments.html)). In our case, it'd be `-executeMethod BitStrap.UMakeCli.<CliMethod>`. For any of these methods, you can pass parameters to them by appending a series of `paramName:paramValue` args to the Unity Cli call.
+
+**NOTE: neither `paramName` nor `paramValue` can have _white spaces_ in them!!**
+
+Also, if you have custom build actions that you'd like to get custom params from the Cli, just append the params as normal and you can access them with `Args.Get( paramName )`.
+
+Possible Cli methods:
+- `BitStrap.UMakeCli.Build`
+  - `target`: which UMake target (recipe) will be built (remember that building a target also executes its pre build actions)
+  - `buildPath`: where the build will be located
+- `BitStrap.UMakeCli.PreActions`
+  - `target`: from which UMake target (recipe) it will execute _pre build actions_
+- `BitStrap.UMakeCli.PostActions`
+  - `target`: from which UMake target (recipe) it will execute _post build actions_
 
 ## Creating Build Actions
 

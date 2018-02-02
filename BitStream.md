@@ -1,6 +1,6 @@
 # BitStream
 
-This class enabled bool, int and float sequential serialization with bit precision. Once you write values to the stream, you can both read them back or access the underlying buffer.
+This class enables bool, int and float sequential serialization with bit precision. Once you write values to the stream, you can both read them back or access the underlying buffer.
 
 This class is particularly useful for critical network data compressing. Say you need to constantly send some ints through the internet but you know that these numbers are always between 0 and 7. This way, they can be stored with only 3 bits. Using `BitStream` it is possible to compress them together just so you have this `byte[]` where every 3 bits represents a number you wrote. On the receiving end, you can recover these numbers from the `byte[]`.
 

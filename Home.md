@@ -1,15 +1,22 @@
 Welcome to the BitStrap wiki!
 
-Here is the manual of the cool features you'll find in this repository :)
+## Getting Started
 
-## Awesome Tools
+Easy! Since this is a Unity project, just download it and then continue from there.
+Alternatively, you can add all assets inside `Assets/BitStrap` to an already existing Unity project.
+
+It is also possible to import it directly from the [AssetStore](https://www.assetstore.unity3d.com/en/#!/content/51416).
+
+## Manual
+
+Here is the manual of all the cool features you'll find in this repository :)
 
 - [UMake](UMake)
 - WebApi
 - EditorGraph
-- RuntimeConsole
+- [RuntimeConsole](RuntimeConsole)
 - Editor Tools
-  - BehaviourButtons
+  - [BehaviourButton](BehaviourButton)
   - Isolate
   - Custom Editors and Property Drawers
 - Tween
