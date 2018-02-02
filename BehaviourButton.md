@@ -27,6 +27,10 @@ By pressing the `Some Function` button, `Hello!` will be print on the console an
 Note, however, that the `[Button]` attribute won't work with custom editors! When writing custom editors, you can call `ButtonAttributeHelper.DrawButtons()` to draw it wherever you want, tho.
 
 ```csharp
+using UnityEngine;
+using UnityEditor;
+using BitStrap;
+
 [CustomEditor( typeof( MyScript )]
 public sealed class MyCustomEditor : Editor
 {
