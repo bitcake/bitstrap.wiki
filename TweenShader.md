@@ -6,7 +6,7 @@ In its inspector, configure the tween duration and witch properties you wish to 
 
 ![TweenShader](https://github.com/bitcake/bitstrap/blob/master/Assets/AssetStoreTools/ScreenShots/Screenshot_TweenShader.png)
 
-For each property, you can set its `to` and `from` state and also its `animation curve`. `TweenShader` only works with properties of type `Color`, `Vector` or `Float`.
+For each property, you can set its `to` and `from` state and also its `animation curve`. Beware that `TweenShader` **only** works with properties of type `Color`, `Vector` or `Float`!
 
 ### Example Code
 
