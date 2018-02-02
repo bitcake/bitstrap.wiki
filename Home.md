@@ -14,7 +14,7 @@ Here is the manual of all the cool features you'll find in this repository :)
 - [UMake](UMake)
 - WebApi
 - EditorGraph
-- RuntimeConsole
+- [RuntimeConsole](RuntimeConsole)
 - Editor Tools
   - BehaviourButtons
   - Isolate
