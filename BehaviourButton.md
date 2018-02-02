@@ -1,4 +1,4 @@
-# BehaviourButton
+#BehaviourButton
 
 If you need to execute a piece of code while in Unity Editor, you can simply put the attribute `[Button]` above a function. Doing that, a button will show on its inspector and clicking it will run that function.
 
