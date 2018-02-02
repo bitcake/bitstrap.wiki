@@ -20,7 +20,7 @@ Here is the manual of all the cool features you'll find in this repository :)
   - [Isolate](Isolate)
   - Custom Editors and Property Drawers
 - Tween
-  - TweenShader
+  - [TweenShader](TweenShader)
 - Util
   - [BitStream](BitStream)
   - [CircularBuffer](CircularBuffer)
