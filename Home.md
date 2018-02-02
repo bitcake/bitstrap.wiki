@@ -16,7 +16,7 @@ Here is the manual of all the cool features you'll find in this repository :)
 - EditorGraph
 - [RuntimeConsole](RuntimeConsole)
 - Editor Tools
-  - BehaviourButtons
+  - [BehaviourButton](BehaviourButton)
   - Isolate
   - Custom Editors and Property Drawers
 - Tween
