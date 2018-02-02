@@ -11,7 +11,7 @@
   - [Isolate](Isolate)
   - Custom Editors and Property Drawers
 - Tween
-  - TweenShader
+  - [TweenShader](TweenShader)
 - Util
   - [BitStream](BitStream)
   - [CircularBuffer](CircularBuffer)
