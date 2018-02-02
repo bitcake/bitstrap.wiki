@@ -21,4 +21,4 @@ With this sample code, `MyScript`'s inspector will look like:
 
 ![BehaviourButton](images/EditorTools/BehaviourButton/inspector.png)
 
-By pressing the `SomeFunction` button, `Hello!` will be print on the console and whatever other code you put there, will also execute.
+By pressing the `Some Function` button, `Hello!` will be print on the console and whatever other code you put there, will also execute.
