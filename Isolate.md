@@ -10,8 +10,10 @@ In order to undo the isolate effets, you can simply press `ctrl+e` again.
 
 ### Example
 
+Before
 ![Before](images/EditorTools/Isolate/before.png)
 
+After
 ![After](images/EditorTools/Isolate/after.png)
 
 Alternatively, you can also activate it by clicking the "little gear" icon on the top right corner of the `Transform` component and then selecting `Isolate`.
@@ -19,6 +21,6 @@ Alternatively, you can also activate it by clicking the "little gear" icon on th
 ![Menu](images/EditorTools/Isolate/menu.png)
 
 ### Important
-It is *not* possible to isolate twice in a row, in order to isolate another group, you have to first undo the first isolate you made.
+It is **not** possible to isolate twice in a row, in order to isolate another group, you have to first undo the first isolate you made.
 
-Also, it's recomended *not* to change scenes or recompile code before you undo the isolate changes. By doing so, you risk losing the previous scene state. ;)
+Also, it's recomended **not** to change scenes or recompile code before you undo the isolate changes. By doing so, you risk losing the previous scene state. ;)
