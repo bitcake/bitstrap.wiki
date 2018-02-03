@@ -13,7 +13,7 @@ If you're unsure of how can BitStrap help you, here's the best place to start lo
 
 [RuntimeConsole](RuntimeConsole) may help you :)
 
-### I want to execute a function while in editor
+### I want to call a function at any time while in editor
 
 [BehaviourButtons](BehaviourButtons) may help you :)
 
