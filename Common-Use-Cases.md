@@ -1,4 +1,4 @@
-# Common Use Cases
+# Common Use Cases [WIP]
 
 A list of common use cases where BitStrap shines!
 If you're unsure of how can BitStrap help you, here's the best place to start looking :)
