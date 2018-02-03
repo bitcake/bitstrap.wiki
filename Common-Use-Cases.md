@@ -31,9 +31,9 @@ If you're unsure of how can BitStrap help you, here's the best place to start lo
 
 ### I'm creating a `CustomEditor`
 
-EditorHelpers may help you :)
+EditorUtilities may help you :)
 
 ### My `AnimationController` assets/code are a mess!!
 
-AnimationHelpers may help you :)
+AnimationUtilities may help you :)
 
