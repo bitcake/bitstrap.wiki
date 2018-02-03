@@ -12,7 +12,7 @@ It is also possible to import it directly from the [AssetStore](https://www.asse
 A list of common use cases where BitStrap shines!
 If you're unsure of how can BitStrap help you, here's the best place to start looking :)
 
-[[List of common use cases](Common-Use-Cases)]
+[List of common use cases](Common-Use-Cases)
 
 ## Manual
 
