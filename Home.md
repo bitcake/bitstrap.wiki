@@ -20,6 +20,7 @@ Here is the manual of all the cool features you'll find in this repository :)
 
 - [UMake](UMake)
 - WebApi
+- [AnimationUtilities](AnimationUtilities)
 - EditorGraph
 - [RuntimeConsole](RuntimeConsole)
 - Editor Tools
