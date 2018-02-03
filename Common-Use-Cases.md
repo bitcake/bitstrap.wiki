@@ -5,10 +5,19 @@ If you're unsure of how can BitStrap help you, here's the best place to start lo
 
 ----
 
-### I want to configure multiple build configurations for the same `BuildTarget`
+### I want multiple build configurations for the same `BuildTarget`
 
-[UMake](UMake) can help you :)
+[UMake](UMake) may help you :)
 
+### I want to see Debug.Logs on a build
 
+[RuntimeConsole](RuntimeConsole) may help you :)
 
+### I want to execute a function while in editor
+
+[BehaviourButtons](BehaviourButtons) may help you :)
+
+### I have a crowded Hierarchy and need to edit a few objects
+
+[Isolate](Isolate) may help you :)
 
