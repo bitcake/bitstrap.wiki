@@ -35,5 +35,5 @@ EditorUtilities may help you :)
 
 ### My `AnimationController` assets/code are a mess!!
 
-AnimationUtilities may help you :)
+[AnimationUtilities](AnimationUtilities) may help you :)
 
