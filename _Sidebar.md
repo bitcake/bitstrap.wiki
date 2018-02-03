@@ -5,6 +5,7 @@
 
 - [UMake](UMake)
 - WebApi
+- [AnimationUtilities](AnimationUtilities)
 - EditorGraph
 - [RuntimeConsole](RuntimeConsole)
 - Editor Tools
