@@ -17,7 +17,19 @@ If you're unsure of how can BitStrap help you, here's the best place to start lo
 
 [BehaviourButtons](BehaviourButtons) may help you :)
 
-### I have a crowded Hierarchy and need to edit a few objects
+### I have a crowded Hierarchy and need to edit a few `GameObjects`
 
 [Isolate](Isolate) may help you :)
+
+### I want to animate some `Material` properties
+
+[TweenShader](TweenShader) may help you :)
+
+### I'm doing some code that involves time
+
+[Timer](Timer) may help you :)
+
+### I'm creating a `CustomEditor`
+
+EditorHelpers may help you :)
 
